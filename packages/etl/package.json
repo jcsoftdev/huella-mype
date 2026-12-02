@@ -1,0 +1,24 @@
+{
+  "name": "@huella-mype/etl",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lane B: OECE bulk files to published huellas",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "etl": "tsx src/cli.ts",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fflate": "^0.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
